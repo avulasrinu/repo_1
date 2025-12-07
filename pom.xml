@@ -10,7 +10,7 @@
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.asr.springboot.fileuploadordownload</groupId>
-	<artifactId>springboot_fileuploadordownload_main</artifactId>
+	<artifactId>springboot_fileuploadordownload_dev</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>springboot_fileuploadordownload</name>
 	<description>springboot.fileuploadordownload</description>
